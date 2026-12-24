@@ -1,3 +1,13 @@
+<!-- 1) თქვენი სიტყვებით ახსენით თუ რაში ვიყენებთ nav თეგს
+2) თქვენი სიტყვებით ახსენით თუ რაში ვიყენებთ id ატრიბუტს ნავიგაციისას
+3) შექმენით HTML გვერდი და დაამატეთ 3 ფოტო width და height ატრიბუტებით, პირველს მიუთითეთ მხოლოდ width, მეორეს მხოლოდ height, ხოლო მესამეს ორივე ერთად, და დააკვირდით პროპორციების ცვლილებას
+4) შექმენით single-page HTML გვერდი 2 სექციით (Services და Gallery). საიტის თავში დაამატეთ ნავიგაციის ლინკები, რომლებიც შესაბამის სექციასთან ჩაგვიყვანს, ხოლო ბოლოში დაამატეთ ლინკი/ღილაკი, რომელიც გვერდის დასაწყისში დაგვაბრუნებს
+5) შექმენით single-page HTML გვერდი 3 სექციით (Intro, Specs, Contact), სათავეში ჩასვით ნავიგაციის ლინკები, ხოლო თითოეული სექციის ბოლოში - ზევით ასვლის ლინკი -->
+
+<!-- 1. nav თეგი გამოიყენება ვებსაიტზე ნავიგაციისთვის. ის არის კონტეინერ თეგი, რომელიც შეიცავს ნავიგაციის ელემენტებს მაგალითად ლინკებს, მენიუს და სხვა.
+nav ეხმარება მომხმარებელს უფრო მარტივად მოძებნოს/იპოვოს ტექსტი ან გვერდები ვებსაიტზე
+2. id ატრიბუტი გამოიყენება ნავიგაცისაას, ის მიეცემა ტექსტს ან გვერდს, რითიც მომხმარებელს შეუძლია იპოვოს nav-ის დახმარებიტ -->
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,28 +16,72 @@
     <title>Homework</title>
 </head>
 <body>
+   
+    3.
+    <br>
+    <img src="./images (7).jpeg" width="300" alt="car">
+    <img src="./images (8).jpeg" height="100" alt='burger car'>
+    <img src="./images (9).jpeg" width="200" height="100" alt='sandwich car'>
+    <br>
+    4.
     
-    <!--what is src used for?-->
-    <!--src (source) is an attribute used to specify the url address of an image or video etc.-->
+    <section id="top"></section>
 
-    <!--what is alt used for?-->
-    <!--alt (alternative text) is also an attribute used to add a text to an image which can be read by by a screen reader or displayed when mouse hovered on it-->
+    <nav>
+        <a href="#services">services</a>
+        <a href="#gallery">gallery</a>
+        <a href="#top">back to top</a>
+    </nav>
 
-    <!--what is width used for?-->
-    <!--width is an attribute used to specify the width of an image-->
 
-    <!--what is height used for?-->
-    <!--height is an attribute used to specify the height of an image-->
+    <section id="services">
+        <h2>Services</h2>
+        <p>hello mcdonalds service may i take your order</p>
+    </section>
 
-    <!-- what is head / body ?-->
-    <!--head is the container for all head elements such as the title, tags, etc-->
-    <!--body is the container for all the elements such as this comment-->
 
-    <!--what is indentation?-->
-    <!--my bad teach i lwk forgot  let this one slip pls-->
-
+    <section id="gallery">
+        <h2>gallery</h2>
+        <p>cool gallery of cool cars</p>
+    </section>
 
     
+    
+    5.
+    <nav>
+        <a href="#intro">intro</a>
+        <a href="#specs">specs</a>
+        <a href="#contact">contact</a>
+        <a href="#top">back to top</a>
+    </nav>
+
+
+    <section id="intro">
+        <h2>intro</h2>
+        <p>hello and welcome to this website</p>
+    </section>
+   
+    <section id='top'>
+        <a href="#top">back to top</a>
+    </section>
+
+    <section id="specs">
+        <h2>specs</h2>
+        <p>here are the specifications of our product</p>
+    </section>
+
+    <section id='top'>
+        <a href="#top">back to top</a>
+    </section>
+
+    <section id="contact">
+        <h2>contact</h2>
+        <p>feel free to reach out to us</p>
+        <b>email: fakeemail@gmail.com</b>
+    </section>
+
+    <section id='top'>
+        <a href="#top">back to top</a>
+    </section>
 </body>
 </html>
-
